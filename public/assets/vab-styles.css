@@ -1,0 +1,528 @@
+/* ============================
+   VAB SHARED STYLES - Light Topography Version
+   Veteran Alliance Bank Website
+   ============================ */
+
+/* ============================
+   ROOT + GLOBALS (VAB Color Scheme)
+   ============================ */
+
+:root {
+  --vab-blue: #1d376c;
+  --vab-red: #eb1946;
+  --vab-frost: #f0f3f8;
+  --vab-font: #8590a6;
+  --vab-link: #98b1e4;
+  --vab-green: #2fa36b;
+  --vab-yellow: #e3b341;
+  --bg-deep: #020715;
+  --bg-panel: #050b19;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Gill Sans MT", "Gill Sans", "Calibri", sans-serif;
+  background: radial-gradient(
+    circle at top left,
+    #253d73 0%,
+    #020715 55%,
+    #010410 100%
+  );
+  color: var(--vab-font);
+  line-height: 1.6;
+  overflow-x: hidden;
+  min-height: 100vh;
+  position: relative;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url('terrainLines (1).png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: repeat;
+  opacity: 0.15;
+  pointer-events: none;
+  z-index: 0;
+  filter: brightness(2.5) invert(1);
+}
+
+/* ============================
+   TOPOGRAPHIC BACKGROUND - LIGHT VERSION
+   ============================ */
+
+/* All main content should be above the topography */
+main, section, footer {
+  position: relative;
+  z-index: 1;
+}
+
+.topographic-bg {
+  position: relative;
+  background: transparent;
+}
+
+.topographic-bg::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url('terrainLines (1).png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: repeat;
+  opacity: 0.15;
+  pointer-events: none;
+  z-index: 0;
+  filter: brightness(2.5) invert(1);
+}
+
+/* ============================
+   NAVIGATION STYLES
+   ============================ */
+
+nav {
+  background: rgba(5, 11, 25, 0.95);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(152, 177, 228, 0.1);
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  z-index: 1000;
+}
+
+.nav-link {
+  color: var(--vab-frost);
+  font-weight: 500;
+  transition: all 0.3s ease;
+  font-size: 14px;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.nav-link:hover {
+  color: var(--vab-link);
+}
+
+.dropdown-menu {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  transition: all 0.3s ease;
+  background: var(--bg-panel);
+  border: 1px solid rgba(152, 177, 228, 0.15);
+}
+
+.dropdown:hover .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.dropdown-menu a {
+  color: var(--vab-font);
+  transition: all 0.2s ease;
+  text-decoration: none;
+}
+
+.dropdown-menu a:hover {
+  background: rgba(29, 55, 108, 0.3);
+  color: var(--vab-link);
+}
+
+/* ============================
+   LOGO STYLES
+   ============================ */
+
+.vab-logo {
+  height: 45px;
+  width: auto;
+  object-fit: contain;
+}
+
+.vab-logo-footer {
+  height: 100px;
+  width: auto;
+  object-fit: contain;
+  margin-bottom: 1rem;
+}
+
+/* ============================
+   BUTTON STYLES
+   ============================ */
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--vab-blue) 0%, #2a4a8f 100%);
+  color: var(--vab-frost);
+  padding: 12px 32px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(152, 177, 228, 0.2);
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(29, 55, 108, 0.4);
+  border-color: var(--vab-link);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--vab-link);
+  padding: 12px 32px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: 2px solid var(--vab-link);
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-secondary:hover {
+  background: rgba(152, 177, 228, 0.1);
+  transform: translateY(-2px);
+}
+
+.btn-accent {
+  background: linear-gradient(135deg, var(--vab-red) 0%, #c91238 100%);
+  color: white;
+  padding: 12px 32px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(235, 25, 70, 0.3);
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-accent:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(235, 25, 70, 0.4);
+}
+
+/* ============================
+   TRUST BADGE
+   ============================ */
+
+.trust-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(5, 11, 25, 0.6);
+  border: 1px solid rgba(152, 177, 228, 0.2);
+  padding: 8px 16px;
+  border-radius: 24px;
+  font-size: 13px;
+  color: var(--vab-frost);
+  font-weight: 500;
+}
+
+/* ============================
+   CARD STYLES
+   ============================ */
+
+.service-card {
+  background: rgba(5, 11, 25, 0.6);
+  border: 1px solid rgba(152, 177, 228, 0.15);
+  border-radius: 16px;
+  padding: 32px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.service-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--vab-blue), var(--vab-red));
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--vab-link);
+  box-shadow: 0 12px 32px rgba(29, 55, 108, 0.3);
+}
+
+.service-card:hover::before {
+  transform: scaleX(1);
+}
+
+.service-card h3 {
+  color: var(--vab-frost);
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  letter-spacing: 0.02em;
+}
+
+.service-card p {
+  color: var(--vab-font);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* ============================
+   COUNTER ANIMATION
+   ============================ */
+
+.counter {
+  transition: all 0.5s ease;
+}
+
+.counter-value {
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--vab-link);
+  letter-spacing: -0.02em;
+}
+
+.counter-label {
+  font-size: 13px;
+  color: var(--vab-font);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* ============================
+   SECTION STYLES
+   ============================ */
+
+.section {
+  padding: 80px 0;
+  position: relative;
+}
+
+.section-title {
+  font-size: 42px;
+  font-weight: 700;
+  color: var(--vab-frost);
+  letter-spacing: 0.02em;
+  margin-bottom: 16px;
+}
+
+.section-subtitle {
+  font-size: 18px;
+  color: var(--vab-font);
+  line-height: 1.6;
+}
+
+.accent-text {
+  background: linear-gradient(135deg, var(--vab-red) 0%, #ff1a4d 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ============================
+   FOOTER STYLES
+   ============================ */
+
+footer {
+  background: var(--bg-panel);
+  border-top: 1px solid rgba(152, 177, 228, 0.1);
+}
+
+footer h4 {
+  color: var(--vab-frost);
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+footer a {
+  color: var(--vab-font);
+  transition: color 0.2s ease;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: var(--vab-link);
+}
+
+/* ============================
+   DISCLOSURE SECTION
+   ============================ */
+
+.disclosure-section {
+  background: var(--bg-panel);
+  border-top: 1px solid rgba(152, 177, 228, 0.1);
+  padding: 48px 0;
+}
+
+.disclosure-section p {
+  font-size: 11px;
+  color: var(--vab-font);
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+
+.disclosure-section strong {
+  color: var(--vab-frost);
+  font-weight: 600;
+}
+
+/* ============================
+   MOBILE MENU
+   ============================ */
+
+.mobile-menu {
+  transform: translateX(-100%);
+  transition: transform 0.3s ease;
+  background: var(--bg-panel);
+  border-right: 1px solid rgba(152, 177, 228, 0.1);
+}
+
+.mobile-menu.active {
+  transform: translateX(0);
+}
+
+/* ============================
+   ANIMATIONS
+   ============================ */
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.logo-ribbon {
+  animation: scroll 30s linear infinite;
+}
+
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.pulse-animation {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+/* ============================
+   FORM STYLES
+   ============================ */
+
+input[type="email"],
+input[type="text"],
+input[type="tel"],
+input[type="number"],
+input[type="file"],
+textarea,
+select {
+  background: rgba(5, 11, 25, 0.6);
+  border: 1px solid rgba(152, 177, 228, 0.2);
+  color: var(--vab-frost);
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  width: 100%;
+  font-family: inherit;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: var(--vab-link);
+  box-shadow: 0 0 0 3px rgba(152, 177, 228, 0.1);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--vab-font);
+  opacity: 0.6;
+}
+
+select {
+  cursor: pointer;
+}
+
+/* ============================
+   RESPONSIVE DESIGN
+   ============================ */
+
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 32px;
+  }
+
+  .section {
+    padding: 60px 0;
+  }
+
+  .vab-logo {
+    height: 35px;
+  }
+
+  .service-card {
+    padding: 24px;
+  }
+
+  .counter-value {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  .section-title {
+    font-size: 28px;
+  }
+
+  .btn-primary,
+  .btn-secondary,
+  .btn-accent {
+    padding: 10px 24px;
+    font-size: 14px;
+  }
+}
