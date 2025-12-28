@@ -98,15 +98,21 @@ export default function Home() {
               {/* Live Stats */}
               <div className="grid grid-cols-3 gap-6 text-center">
                 <div data-target="10000" className="counter">
-                  <div ref={(el) => el && countersRef.current.push(el)} className="counter-value">0</div>
+                  <div ref={(el) => {
+                    if (el) countersRef.current.push(el);
+                  }} className="counter-value">0</div>
                   <div className="counter-label">Veterans Served</div>
                 </div>
                 <div data-target="500" className="counter">
-                  <div ref={(el) => el && countersRef.current.push(el)} className="counter-value">0</div>
+                  <div ref={(el) => {
+                    if (el) countersRef.current.push(el);
+                  }} className="counter-value">0</div>
                   <div className="counter-label">Years Combined Service</div>
                 </div>
                 <div data-target="98" className="counter">
-                  <div ref={(el) => el && countersRef.current.push(el)} className="counter-value">0%</div>
+                  <div ref={(el) => {
+                    if (el) countersRef.current.push(el);
+                  }} className="counter-value">0%</div>
                   <div className="counter-label">Actually Get It</div>
                 </div>
               </div>

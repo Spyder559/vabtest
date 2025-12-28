@@ -1,126 +1,36 @@
-# Veteran Alliance Bank - Next.js Website
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-A modern, Next.js-powered website for Veteran Alliance Bank, converted from a static HTML/CSS website to a full Next.js application with TypeScript and Tailwind CSS.
+## Getting Started
 
-## 🚀 Features
-
-- **Next.js 16** with App Router
-- **TypeScript** for type safety
-- **Tailwind CSS** for styling
-- **Responsive Design** - Mobile-first approach
-- **Interactive Components** - Counter animations, hover effects
-- **Custom CSS Variables** - VAB color scheme and branding
-- **Font Awesome** icons
-- **Light Topography Design** - Professional terrain lines background
-
-## 📦 Installation
-
-```bash
-npm install
-```
-
-## 🛠️ Development
-
-Run the development server:
+First, run the development server:
 
 ```bash
 npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-## 🏗️ Build
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-Build the application for production:
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-```bash
-npm run build
-```
+## Learn More
 
-## 🚢 Production
+To learn more about Next.js, take a look at the following resources:
 
-Start the production server:
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-```bash
-npm start
-```
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-## 📁 Project Structure
+## Deploy on Vercel
 
-```
-vab-nextjs/
-├── public/
-│   └── assets/
-│       ├── Veteran Alliance Bank Logo.png
-│       ├── terrainLines (1).png
-│       └── vab-scripts.js
-├── src/
-│   ├── app/
-│   │   ├── layout.tsx       # Root layout with metadata
-│   │   ├── page.tsx         # Homepage
-│   │   └── globals.css      # Global styles and Tailwind
-│   └── components/
-│       ├── Navigation.tsx   # Navigation component
-│       └── Footer.tsx       # Footer component
-└── package.json
-```
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-## 🎨 Styling
-
-The project uses custom CSS variables for the VAB color scheme:
-
-- `--vab-blue`: Primary blue color (#1d376c)
-- `--vab-red`: Accent red color (#eb1946)
-- `--vab-frost`: Frost/light color (#f0f3f8)
-- `--vab-font`: Font text color (#8590a6)
-- `--vab-link`: Link color (#98b1e4)
-- `--bg-deep`: Deep background (#020715)
-- `--bg-panel`: Panel background (#050b19)
-
-## 📄 Pages
-
-The following pages are planned for implementation:
-
-- ✅ `/` - Homepage
-- 🔄 `/about` - About Us
-- 🔄 `/personal-banking` - Personal Banking
-- 🔄 `/home-warranty` - Home Warranty
-- 🔄 `/blog` - Blog
-- 🔄 `/careers` - Careers
-- 🔄 `/swag-store` - Swag Store
-
-## 🔧 Technologies Used
-
-- **Next.js 16.1.1** - React framework
-- **React 19** - UI library
-- **TypeScript** - Type safety
-- **Tailwind CSS** - Utility-first CSS framework
-- **Font Awesome 6.0** - Icons
-- **Inter Font** - Typography
-
-## 📝 Notes
-
-- This is a demonstration website for Veteran Alliance Bank
-- The website features a professional dark theme with light topography background
-- All navigation links are set up, with placeholder routes to be implemented
-- Mobile-responsive design with hamburger menu
-- Counter animations on the homepage
-- Smooth transitions and hover effects
-
-## 🚀 Deployment
-
-This Next.js application can be deployed to:
-
-- **Vercel** (recommended for Next.js)
-- **Netlify**
-- **AWS Amplify**
-- **Railway**
-- Any Node.js hosting provider
-
-## 📄 License
-
-© 2024 Veteran Alliance Bank. All rights reserved.
-
----
-
-**Built with ❤️ for veterans who serve**
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
